@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 1 - CSS Assessment</title>
+    <style>
+      .container {
+                width:1000px;
+                height:600px ;
+                border: 2px solid black;
+                display: grid;
+             grid-row: auto;
+              }
+              .container >header{
+                display: grid;
+                grid-template-columns: 300px 700px;
+           }
+            .container > header>.header-section{
+              background-color: black;
+              color: white;
+            }
+             .container > header>.menu-section{
+              background-color:red;
+              color: white;
+            }
+             .hero-section{
+                  width: 1000px;
+                  height: 100px;
+                  columns: white;
+                  background-color: #6496ED;
+
+            }
+            .container>section{
+                    height: fit-content;
+            }
+           .main-section {
+            background-color: #001F54;
+            color: white;
+           }   
+           .empty-section{
+            background-color: white;
+
+           }
+           .image-section{
+            background-color:#90EE90;
+            color: black;
+           }
+           .extra-section{
+            background-color: #228B22 ;
+            color: black;
+           }
+           .container>footer{
+            background-color:#F5DEB3 ;
+            color: black;
+           }
+      /* 
+      Your styling code goes below 
+
+      Read the image enclosed and start working on the CSS.
+
+      Background Colors for the design 
+      1. Header Div → #000000
+      2. Menu Div → #E63946
+      3. Hero Div → #6495ED
+      4. Main Div → #001F54
+      5. Image Section Div → #90EE90
+      6. Extra → #228B22
+      7. Banner/Footer Div → #F5DEB3
+      8. White → #FFF
+      */
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- HEADER SECTION -->
+      <header>
+        <div class="header-section">Header</div>
+        <div class="menu-section">Menu</div>
+      </header>
+    
+
+      <!-- MAIN SECTION -->
+      <section>
+        <div class="hero-section">HERO</div>
+        <main class="main-section">MAIN</main>
+        <div class="empty-section">EMPTY</div>
+        <div class="image-section">IMAGE</div>
+        <div class="extra">EXTRA</div>
+      </section>
+
+      <!-- FOOTER SECTION -->
+      <footer>Banner</footer>
+    </div>
+  </body>
+</html>
